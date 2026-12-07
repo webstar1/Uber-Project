@@ -1,6 +1,6 @@
 # Uber Rides Data Engineering Pipeline
 
-A data engineering project that brings together historical Uber ride data and newly generated ride events. The pipeline uses Microsoft Azure Data Lake Storage, Azure Event Hubs, and Databricks to ingest, transform, and organize the data into Bronze, Silver, and Gold layers.
+A data engineering project that brings together historical Uber ride data and newly generated ride events. The pipeline uses Microsoft Azure Data Lake Storage, Azure Event Hubs, and Databricks to ingest, transform, and organise the data into Bronze, Silver, and Gold layers.
 
 ## Project overview
 
