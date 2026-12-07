@@ -65,5 +65,3 @@ uvicorn api:app --reload
 ```
 
 The application is available locally at `http://127.0.0.1:8000`.
-
-> **Credentials:** Keep Azure credentials and connection strings out of source control. Supply them through environment variables or another secure secrets-management mechanism.
