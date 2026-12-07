@@ -1,7 +1,7 @@
 [project]
-name = "event-tutorial"
+name = "uber-streaming-pipeline"
 version = "0.1.0"
-description = "Add your description here"
+description = "Uber Data Engineering project for streaming data"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
